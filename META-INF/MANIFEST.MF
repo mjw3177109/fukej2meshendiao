@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+MicroEdition-Configuration: CLDC-1.0
+MIDlet-Name: 神雕侠侣1古墓情缘
+MIDlet-Vendor: 联动纳维
+MIDlet-1: 神雕侠侣1古墓情缘, /icon1.png, Midlet
+MIDlet-Version: 1.0
+MicroEdition-Profile: MIDP-1.0
+
